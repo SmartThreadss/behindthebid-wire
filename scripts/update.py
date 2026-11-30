@@ -25,28 +25,49 @@ DATA = os.path.join(ROOT, "data", "items.json")
 SITE = os.path.join(ROOT, "site")
 
 MODEL = os.environ.get("BTB_MODEL", "claude-haiku-5-5")
-MAX_NEW_PER_RUN = 12          # cap AI calls per run
+MAX_NEW_PER_RUN = 20          # cap AI calls per run
 KEEP_DAYS = 14                # items older than this drop off the site
 MAX_AGE_HOURS = 72            # ignore feed entries older than this
 
 GOOGLE_NEWS_QUERIES = [
-    "Whatnot live shopping",
-    "Whatnot sellers",
-    "TikTok Shop LIVE",
-    "TikTok Shop sellers",
-    "eBay Live",
-    "livestream shopping",
-    "live commerce",
-    "Amazon Live shopping",
-    "Shopee Live",
-    "StockX Live",
-    "Fanatics Live",
-    "Instagram shopping affiliate",
+    # Whatnot
+    "Whatnot live shopping", "Whatnot sellers", "Whatnot app",
+    # TikTok
+    "TikTok Shop LIVE", "TikTok Shop sellers", "TikTok Shop affiliate",
+    # eBay / Amazon / Instagram / YouTube
+    "eBay Live", "Amazon Live shopping", "Instagram shopping affiliate",
+    "Instagram Live shopping", "YouTube Shopping live",
+    # Other live platforms
+    "Poshmark live", "Depop live", "Mercari live", "TalkShopLive",
+    "CommentSold", "Popshop Live", "NTWRK app", "StockX Live",
+    "Fanatics Live", "Fanatics Collect", "Shopify live shopping",
+    "QVC streaming", "Shopee Live", "Lazada live",
+    # The whole category
+    "livestream shopping", "live commerce", "live selling",
+    "social commerce", "shoppable video", "creator commerce",
+    "live auction app", "resale live selling",
 ]
 
 DIRECT_FEEDS = [
     ("Value Added Resource", "https://www.valueaddedresource.net/rss/"),
     ("Whatnot blog", "https://blog.teamwhatnot.com/unitedstates?format=rss"),
+    ("Modern Retail", "https://www.modernretail.co/feed/"),
+    ("Retail Dive", "https://www.retaildive.com/feeds/news/"),
+    ("ChannelX", "https://channelx.world/feed/"),
+    ("TechCrunch Commerce", "https://techcrunch.com/category/commerce/feed/"),
+    ("Tubefilter", "https://www.tubefilter.com/feed/"),
+    ("eBay Inc.", "https://www.ebayinc.com/stories/news/feed/"),
+    ("Reddit r/whatnotapp", "https://www.reddit.com/r/whatnotapp/new/.rss"),
+    ("Reddit r/TikTokShop", "https://www.reddit.com/r/TikTokShop/new/.rss"),
+    ("Reddit r/Flipping", "https://www.reddit.com/r/Flipping/new/.rss"),
+]
+
+# Direct feeds cover lots of topics, so only items mentioning one of these go to the AI.
+KEYWORDS = [
+    "live", "livestream", "whatnot", "tiktok shop", "ebay", "auction", "seller",
+    "social commerce", "shoppable", "creator", "affiliate", "poshmark", "depop",
+    "mercari", "stockx", "fanatics", "qvc", "shopee", "lazada", "talkshop",
+    "commentsold", "popshop", "ntwrk", "resale", "marketplace",
 ]
 
 UA = "Mozilla/5.0 (compatible; BehindTheBidWire/1.0; +https://github.com)"
@@ -110,7 +131,10 @@ def collect():
             print(f"[warn] {q}: {e}", file=sys.stderr)
     for name, url in DIRECT_FEEDS:
         try:
-            entries += parse_feed(fetch(url), name)
+            for e in parse_feed(fetch(url), name):
+                text = (e["title"] + " " + e["desc"]).lower()
+                if any(k in text for k in KEYWORDS):
+                    entries.append(e)
         except Exception as e:
             print(f"[warn] {name}: {e}", file=sys.stderr)
     return entries
@@ -278,7 +302,7 @@ def build(items):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="refresh" content="600">
 <title>Behind the Bid Wire — live commerce news for sellers</title>
-<meta name="description" content="Live commerce news for sellers, updated every 10 minutes: Whatnot, TikTok Shop, eBay Live and more.">
+<meta name="description" content="Live commerce news for sellers, updated every 10 minutes: Whatnot, TikTok Shop, eBay Live, Instagram, YouTube, Poshmark and more.">
 <style>{CSS}</style></head><body><div class="wrap">
 <header><div class="logo">B</div><div><div class="brand">BEHIND THE BID</div>
 <div class="tag">Live commerce news for sellers</div></div><div class="live">● Updated {esc(updated)}</div></header>
