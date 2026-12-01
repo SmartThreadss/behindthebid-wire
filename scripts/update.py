@@ -286,9 +286,32 @@ def card(i, now):
             f'<div class="hl">{esc(i["headline"])}</div>{why}</a>')
 
 
+GENERIC = {"tiktok", "shop", "shopping", "live", "livestream", "commerce", "social",
+           "seller", "sellers", "creator", "creators", "with", "from", "into", "over",
+           "after", "this", "that", "their", "will", "more", "about", "platform", "news"}
+
+
+def sig(headline):
+    return {w for w in re.findall(r"[a-z0-9]+", headline.lower())
+            if len(w) > 3 and w not in GENERIC}
+
+
+def dedupe(items):
+    """Show one card per story when several outlets cover the same news."""
+    kept, sigs = [], []
+    for i in sorted(items, key=lambda i: (-i["score"], i["published"])):
+        s = sig(i["headline"])
+        dup = any(len(s & t) >= 3 and len(s & t) / min(len(s), len(t)) >= 0.5
+                  for t in sigs if s and t)
+        if not dup:
+            kept.append(i)
+            sigs.append(s)
+    return kept
+
+
 def build(items):
     now = datetime.now(timezone.utc)
-    vis = [i for i in items if not i.get("hidden")]
+    vis = dedupe([i for i in items if not i.get("hidden")])
     vis.sort(key=lambda i: i["published"], reverse=True)
     day_ago = now - timedelta(hours=24)
     top = sorted([i for i in vis if datetime.fromisoformat(i["published"]) > day_ago],
