@@ -2,11 +2,12 @@ name: Update the Wire
 
 on:
   schedule:
-    - cron: "*/10 * * * *"   # GitHub fires this roughly hourly; each run then refreshes every 10 min
+    - cron: "*/10 * * * *"   # backup trigger; each run also restarts itself at the end
   workflow_dispatch: {}
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: wire
@@ -47,3 +48,9 @@ jobs:
             ) || echo "publish failed this round"
             if [ "$i" -lt 6 ]; then sleep 540; fi
           done
+
+      - name: Start the next hour
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update.yml --ref main --repo "$GITHUB_REPOSITORY" || echo "could not restart"
