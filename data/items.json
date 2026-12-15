@@ -1,25 +1,5 @@
 [
  {
-  "id": "6eeb92908a120ae6",
-  "hidden": true,
-  "added": "2026-12-01T18:34:31.810983+00:00"
- },
- {
-  "id": "94b92bd4d05197ce",
-  "hidden": true,
-  "added": "2026-12-01T18:34:31.810983+00:00"
- },
- {
-  "id": "603eb0e461b4d331",
-  "hidden": true,
-  "added": "2026-12-01T18:34:31.810983+00:00"
- },
- {
-  "id": "9bbb8f605ff23b13",
-  "hidden": true,
-  "added": "2026-12-01T18:34:31.810983+00:00"
- },
- {
   "id": "050e86df10e3f601",
   "hidden": true,
   "added": "2026-12-01T18:43:56.498106+00:00"
@@ -40117,5 +40097,36 @@
   "id": "4cd7aae65bc92fbc",
   "hidden": true,
   "added": "2026-12-15T18:28:20.569318+00:00"
+ },
+ {
+  "id": "d52228de641ff3da",
+  "hidden": true,
+  "added": "2026-12-15T18:37:47.251960+00:00"
+ },
+ {
+  "id": "2f0b03bd37f8e005",
+  "headline": "Meta's Muse is only the beginning of AI agents in retail",
+  "why": "An opinion-style piece says Meta's Muse points to a wider shift toward AI agents in retail. The text gives no details on what Muse does, so sellers should treat it as a trend signal, not a platform change.",
+  "category": "Trend",
+  "score": 3,
+  "source": "channelx.world",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYTJBQmlxaUd3RWp6NGIxaEhKTGxKbEZmbmltdnRrcWI0TE95M1dDRkNoNHlaeHBRYzBTRnRHMXNCYnhSSjcxQmNSRzU5bGtTa2ItYllIMU0yT0VJWlRiZWJmSjVOWmloN2JxS2lHbzFrOEl2eTVLcFNsdXRsRmZZY1pXYWVUVkRPOURCbzRzRWE?oc=5",
+  "published": "2026-12-15T18:26:35+00:00",
+  "added": "2026-12-15T18:37:47.251960+00:00"
+ },
+ {
+  "id": "03e27b738b521a42",
+  "hidden": true,
+  "added": "2026-12-15T18:37:47.251960+00:00"
+ },
+ {
+  "id": "2d13be73dda4a263",
+  "hidden": true,
+  "added": "2026-12-15T18:37:47.251960+00:00"
+ },
+ {
+  "id": "13699b1cba82ed92",
+  "hidden": true,
+  "added": "2026-12-15T18:37:47.251960+00:00"
  }
 ]
