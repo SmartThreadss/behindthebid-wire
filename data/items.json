@@ -1,15 +1,5 @@
 [
  {
-  "id": "9bb8ca842512dd68",
-  "hidden": true,
-  "added": "2026-12-01T15:13:38.418726+00:00"
- },
- {
-  "id": "e4225d990b9e6c31",
-  "hidden": true,
-  "added": "2026-12-01T15:13:38.418726+00:00"
- },
- {
   "id": "f7650cd1a5e272b2",
   "hidden": true,
   "added": "2026-12-01T15:22:57.665843+00:00"
@@ -40173,5 +40163,37 @@
   "id": "191f47565c51c6bd",
   "hidden": true,
   "added": "2026-12-15T15:09:43.342033+00:00"
+ },
+ {
+  "id": "d56556a6dbd62c25",
+  "headline": "Videowise and Poq Partner to Bring Live Shopping Into Enterprise Brand Apps",
+  "why": "Videowise and Poq announced a partnership to put live shopping and shoppable video inside enterprise brands' own apps. The item gives no details on rollout or terms, but it signals more live commerce tools being built into brand apps rather than only third-party platforms.",
+  "category": "Launch",
+  "score": 4,
+  "source": "The Joplin Globe",
+  "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQN3Z1akhCRmJ4cjdpcEtBdUJ1WUNuMl8wOVhKMlgtOFViN2gtcmY3cEEtdHNEd09rd0h2eWdwYTJkR3h6dzVwRVoyaGJybFlRRUVvVWV5cm8xR29Ga0ZPam9pLXJtWERoUEtCQXJzLWpkZFljVTl0dG9iWkRmaE9EeHBzRVo3QVRtdXJBTGFXaExlZm1SM1ItS0ZOampsZ2tabWdPX1hPNHN2TGtRTkk0aHhYbHlGTkYyeUVwanBHTWlYd3NtNjN0U0I4V0ZYbnhlZnZNU2xDbGhFQ1NacVZEb0lKRWJRTlMtUGJWLXFGVEY4UWc5RzBTQ3E3TlhxR3gwTVFlRE5KSEhSWi1kbDJNUi1uQ0FteTdvc3g0OWYyMDdGc3NVWUE?oc=5",
+  "published": "2026-12-15T15:06:37+00:00",
+  "added": "2026-12-15T15:19:02.799914+00:00"
+ },
+ {
+  "id": "114bdb802932690f",
+  "headline": "Kenyans lead in tipping online creators but lag in earning from content",
+  "why": "A Business Daily report says Kenyans tip online creators more than most, but local creators earn less from their content. The text doesn't name platforms or figures, so the link to live selling is indirect, mainly through tips as a creator income stream.",
+  "category": "Trend",
+  "score": 3,
+  "source": "Business Daily",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlZCV3BsRHE3ZE1aWDBOUk80dE9MV2puMWlkR0dZQ01iLVJmQzRTZm5yQk96eGlzdjhlamp6MjJ0QTkxckFLVkpESVNxS1o5TTZsU3JlMDVnYW1oUUo2MlAxUkd3dmk3S1c5MDJLQjF5WDBCdU1fMGxMeEUtdVlpeWt4bC1iMVZBWTJBU2tyWEZZdThTZFhWYzRBN21US1hDbzRsRHFpdmlLNU56V3pDQndtRnF3MWpI?oc=5",
+  "published": "2026-12-15T14:15:00+00:00",
+  "added": "2026-12-15T15:19:02.799914+00:00"
+ },
+ {
+  "id": "8778ec102d8f4da7",
+  "hidden": true,
+  "added": "2026-12-15T15:19:02.799914+00:00"
+ },
+ {
+  "id": "195d9fde29a3e46f",
+  "hidden": true,
+  "added": "2026-12-15T15:19:02.799914+00:00"
  }
 ]
