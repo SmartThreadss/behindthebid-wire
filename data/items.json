@@ -1,25 +1,5 @@
 [
  {
-  "id": "906af31e766de93b",
-  "hidden": true,
-  "added": "2026-12-03T13:01:07.536008+00:00"
- },
- {
-  "id": "e3be31f1f39606c3",
-  "hidden": true,
-  "added": "2026-12-03T13:01:07.536008+00:00"
- },
- {
-  "id": "806991d09accdd82",
-  "hidden": true,
-  "added": "2026-12-03T13:01:38.789880+00:00"
- },
- {
-  "id": "4f01f86964a4bb60",
-  "hidden": true,
-  "added": "2026-12-03T13:01:38.789880+00:00"
- },
- {
   "id": "671e3b42089958e3",
   "hidden": true,
   "added": "2026-12-03T13:11:00.194693+00:00"
@@ -39841,5 +39821,36 @@
   "id": "1dd0f78928bca3d4",
   "hidden": true,
   "added": "2026-12-17T12:54:20.318028+00:00"
+ },
+ {
+  "id": "3f395d71f1d3fa75",
+  "hidden": true,
+  "added": "2026-12-17T13:03:40.746067+00:00"
+ },
+ {
+  "id": "b0d2b163a1a66167",
+  "headline": "Walmart is tapping creators to win a bigger share of ad budgets",
+  "why": "Walmart is using creators to help it capture a larger slice of advertising spend. For live sellers, it signals that big retailers see creator-driven marketing as a growing way to reach shoppers.",
+  "category": "Trend",
+  "score": 4,
+  "source": "Business Insider",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVlQOXp0ZzgyeW9YX244eWlRX3FmMWNyVThyMFZOQ0piRDVaYTlkNnNxZG10Q0lWRU9YN1lyOHYwbTBVV1JGeDBRQXRSS19lR3dsX3lhbW1fMW9pZ1hNMnZiUi1FMjRaNlVTbnBrU2poQ1pOZ2dqVC1mNGs5Yms1Njc3NnVWY09YSU1lSDV3cWJvTTA4SXZweVpMREcyeDVOTi1TcmxjRFZlNkU?oc=5",
+  "published": "2026-12-17T13:00:00+00:00",
+  "added": "2026-12-17T13:03:40.746067+00:00"
+ },
+ {
+  "id": "8acd5554696040f4",
+  "hidden": true,
+  "added": "2026-12-17T13:03:40.746067+00:00"
+ },
+ {
+  "id": "549df2dff6415888",
+  "hidden": true,
+  "added": "2026-12-17T13:03:40.746067+00:00"
+ },
+ {
+  "id": "2122cb7fe1058dbe",
+  "hidden": true,
+  "added": "2026-12-17T13:03:40.746067+00:00"
  }
 ]
