@@ -1,25 +1,5 @@
 [
  {
-  "id": "4b93e6fd6ebff47f",
-  "hidden": true,
-  "added": "2026-12-05T23:20:37.044800+00:00"
- },
- {
-  "id": "88f7aefa69424c67",
-  "hidden": true,
-  "added": "2026-12-05T23:20:37.044800+00:00"
- },
- {
-  "id": "57482a692397eb8e",
-  "hidden": true,
-  "added": "2026-12-05T23:20:37.044800+00:00"
- },
- {
-  "id": "9acb200793e305f6",
-  "hidden": true,
-  "added": "2026-12-05T23:20:37.044800+00:00"
- },
- {
   "id": "6a17ea49e1d2b388",
   "hidden": true,
   "added": "2026-12-05T23:30:00.009419+00:00"
@@ -39663,5 +39643,26 @@
   "id": "971c3acc3cd2c118",
   "hidden": true,
   "added": "2026-12-19T23:13:48.688991+00:00"
+ },
+ {
+  "id": "aba96217471190a2",
+  "headline": "UniUni Shutdown Exposes Risks in Marketplaces' Low-Cost Carrier Model",
+  "why": "UniUni has halted US shipments, which exposes the risks of the low-cost delivery model that resale marketplaces increasingly rely on for logistics. Sellers who depend on these platforms' shipping may see delays or disruption.",
+  "category": "Platform change",
+  "score": 6,
+  "source": "Value Added Resource",
+  "link": "https://www.valueaddedresource.net/uniuni-shutdown/",
+  "published": "2026-12-19T23:18:05+00:00",
+  "added": "2026-12-19T23:23:12.390309+00:00"
+ },
+ {
+  "id": "cc965f3e31944468",
+  "hidden": true,
+  "added": "2026-12-19T23:23:12.390309+00:00"
+ },
+ {
+  "id": "734c1b1f2f057cdc",
+  "hidden": true,
+  "added": "2026-12-19T23:23:12.390309+00:00"
  }
 ]
