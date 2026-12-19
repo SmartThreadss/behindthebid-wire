@@ -1,30 +1,5 @@
 [
  {
-  "id": "b727c18887c6fb72",
-  "hidden": true,
-  "added": "2026-12-05T21:36:50.241228+00:00"
- },
- {
-  "id": "c39ed19d3907b57c",
-  "hidden": true,
-  "added": "2026-12-05T21:36:50.241228+00:00"
- },
- {
-  "id": "8046de84989c2ce0",
-  "hidden": true,
-  "added": "2026-12-05T21:36:50.241228+00:00"
- },
- {
-  "id": "7374fe84ab259954",
-  "hidden": true,
-  "added": "2026-12-05T21:36:50.241228+00:00"
- },
- {
-  "id": "524b7b1f18d82196",
-  "hidden": true,
-  "added": "2026-12-05T21:36:50.241228+00:00"
- },
- {
   "id": "e214321210204409",
   "headline": "TikTok Shop's profit view counts fees and ads, not what the goods cost",
   "why": "TikTok Shop's profit figure accounts for platform fees and advertising but not the cost of the goods themselves. Sellers should track their product costs separately to know their real margins.",
@@ -39647,5 +39622,20 @@
   "id": "2edb37a9902a23da",
   "hidden": true,
   "added": "2026-12-19T21:29:51.990461+00:00"
+ },
+ {
+  "id": "7e42037a82cbf5dd",
+  "hidden": true,
+  "added": "2026-12-19T21:39:12.179945+00:00"
+ },
+ {
+  "id": "e1df284d8b020930",
+  "hidden": true,
+  "added": "2026-12-19T21:39:12.179945+00:00"
+ },
+ {
+  "id": "a81fc2c34a325ba8",
+  "hidden": true,
+  "added": "2026-12-19T21:39:12.179945+00:00"
  }
 ]
