@@ -1,10 +1,5 @@
 [
  {
-  "id": "2d1cbb9c9f738e3d",
-  "hidden": true,
-  "added": "2026-12-07T15:13:10.492120+00:00"
- },
- {
   "id": "f3eb6cb2fc67af81",
   "hidden": true,
   "added": "2026-12-07T15:22:27.930424+00:00"
@@ -38896,5 +38891,26 @@
   "id": "227466b0baab50dc",
   "hidden": true,
   "added": "2026-12-21T15:12:30.325117+00:00"
+ },
+ {
+  "id": "cf81cfd946f06661",
+  "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+  "why": "Amazon has reached an AI shopping deal with Instinct and is ending its ban on outside shopping agents. The details are thin in this item, but a change to who can shop on Amazon may affect how buyers find products, including sellers on Amazon Live.",
+  "category": "Platform change",
+  "score": 5,
+  "source": "CNBC",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45a05qLWViQU5jLVNZbVJudlZ0VUlXWThrd0lYVjZrZzlSZHlYVzNZazRXazZNamhRR0pmNEtQWkV1dlpLeVJHX3NJLUJpa2F1SFpXMUlwZEJUR1p2RWdSSWNrMDRSazBDdEF3NTFn0gFzQVVfeXFMTWx2OGM5Nk8xSXZpaEJ5dlBmUDJXeFhDQkN0QTNvczNLd0U0REpHdDJEZnJ5MmJZVnJEZFRnR243WlRoY1BnOWlld1FxQ3JEWlg5RVo3dGdXbUZGYWxPUF9nNlRKS0dOUE1xSFNXYldpc0xUUQ?oc=5",
+  "published": "2026-12-21T14:22:15+00:00",
+  "added": "2026-12-21T15:22:00.576905+00:00"
+ },
+ {
+  "id": "fcf1ef02a4ae73f5",
+  "hidden": true,
+  "added": "2026-12-21T15:22:00.576905+00:00"
+ },
+ {
+  "id": "2c634e4cb3ab7a10",
+  "hidden": true,
+  "added": "2026-12-21T15:22:00.576905+00:00"
  }
 ]
