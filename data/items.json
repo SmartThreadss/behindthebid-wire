@@ -1,20 +1,5 @@
 [
  {
-  "id": "38dab9d0dcee437e",
-  "hidden": true,
-  "added": "2026-12-07T07:09:08.079216+00:00"
- },
- {
-  "id": "1593d33da4add3f4",
-  "hidden": true,
-  "added": "2026-12-07T07:09:08.079216+00:00"
- },
- {
-  "id": "3a93335ca3bf9df9",
-  "hidden": true,
-  "added": "2026-12-07T07:09:08.079216+00:00"
- },
- {
   "id": "59f1535bb434978d",
   "headline": "LINE Survey Finds 46% Of Thai Buyers Purchase Luxury Via Chat",
   "why": "A LINE survey reports that 46% of Thai buyers have purchased luxury goods via chat. For sellers on social platforms, it points to messaging as a real purchase channel in Southeast Asia.",
@@ -39079,5 +39064,37 @@
   "id": "4f171697ab010019",
   "hidden": true,
   "added": "2026-12-21T07:00:03.898412+00:00"
+ },
+ {
+  "id": "769440f474bc90af",
+  "headline": "Korean skincare brand Fromnature opens a US TikTok Shop",
+  "why": "Fromnature, a Korean skincare brand, has launched a TikTok Shop in the US. It is one more example of beauty brands moving into TikTok Shop, which may matter to sellers competing in that category.",
+  "category": "Launch",
+  "score": 4,
+  "source": "Happi | Household And Personal Products Industry",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRDBEODlQN2MtTzFLb0paME9HSE1kQS1GSGRDcVFBQ0RTNTAzRC1OTmI5UldWa1JGLUlZd2ZXYkhwaVdQZ1k4TXZFMlhHWnN2SHZsOHZDTURJYU55VzNJQlNhV1NpS1oyb250QlFzTmJ0MmIzZVpTZm9EQjZ4SUFzdjhSaXRqS0pSamVVQlpCMldvcmhX?oc=5",
+  "published": "2026-12-21T07:00:00+00:00",
+  "added": "2026-12-21T07:10:06.750306+00:00"
+ },
+ {
+  "id": "22cd696fefe67bca",
+  "headline": "Zoomers aren't powering social commerce; parents are, according to eMarketer",
+  "why": "eMarketer reports that parents, not Gen Z, are driving social commerce growth. The item gives no figures, so treat it as a directional signal about who buys, and consider whether your audience targeting still fits.",
+  "category": "Trend",
+  "score": 5,
+  "source": "eMarketer",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vcXRxclp2dVhsUm0wTUQ4VWNDa1FUc1UtVlZaUmJSWGd2THA1Q1JNaTlOY0hpOVdubnNwZVZZalNHQ1d3MkozeXpqQXZiWW5vR2R5blNzVUZmTmgyNEZVaExEZ3VsQnZJTEI3bTJqZm1KYjRZdGZEZUFqQ2o?oc=5",
+  "published": "2026-12-21T06:05:20+00:00",
+  "added": "2026-12-21T07:10:06.750306+00:00"
+ },
+ {
+  "id": "73334bc418620c1b",
+  "hidden": true,
+  "added": "2026-12-21T07:10:06.750306+00:00"
+ },
+ {
+  "id": "106d7b4ec5a4f5cd",
+  "hidden": true,
+  "added": "2026-12-21T07:10:06.750306+00:00"
  }
 ]
