@@ -1,20 +1,5 @@
 [
  {
-  "id": "4393f963e41e603f",
-  "hidden": true,
-  "added": "2026-12-07T17:54:40.924008+00:00"
- },
- {
-  "id": "22a42ef82d0a1907",
-  "hidden": true,
-  "added": "2026-12-07T17:54:40.924008+00:00"
- },
- {
-  "id": "23ef853dab20acc5",
-  "hidden": true,
-  "added": "2026-12-07T17:54:40.924008+00:00"
- },
- {
   "id": "a75b4cfe67cd9a58",
   "hidden": true,
   "added": "2026-12-07T18:04:03.915157+00:00"
@@ -38771,5 +38756,26 @@
   "id": "190d113be799c3df",
   "hidden": true,
   "added": "2026-12-21T17:45:25.877600+00:00"
+ },
+ {
+  "id": "b8f4e8bff732f61a",
+  "headline": "Amazon Partners With Instinct to Bring AI Shopping to Messaging Apps",
+  "why": "Amazon is partnering with Instinct to bring AI-powered shopping into messaging apps. The item gives no details on how it works, so sellers should watch for specifics on where buyers will shop and how products get discovered.",
+  "category": "Platform change",
+  "score": 5,
+  "source": "Analytics India Magazine",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdzlDTW5QMmRQbm1MMlBydkQzVjYtU2hoOXVYaWNsRHZDM2wtZ1A5a1YwM3llNEpGTWR5YWJlR19PVHo1Mm9NWlBuYXVlczJMUG43cTEteGYyb01icVdoZ3R4Tm1zQ1dBMDVoZ2tOcWZTenVpY0RCeUNLVEJaNC1oa1NKa0FENmsxQWFxVHBnaERTcng1Y0ltS2gtX3JSTzFSSTZtd2VPVmxWUQ?oc=5",
+  "published": "2026-12-21T17:00:26+00:00",
+  "added": "2026-12-21T17:54:43.256692+00:00"
+ },
+ {
+  "id": "0447603b89906a69",
+  "hidden": true,
+  "added": "2026-12-21T17:54:43.256692+00:00"
+ },
+ {
+  "id": "9b4bd50c8847a076",
+  "hidden": true,
+  "added": "2026-12-21T17:54:43.256692+00:00"
  }
 ]
