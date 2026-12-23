@@ -1,15 +1,5 @@
 [
  {
-  "id": "37d9b85c238ac504",
-  "hidden": true,
-  "added": "2026-12-09T12:40:57.083664+00:00"
- },
- {
-  "id": "ea40eb7383ac5665",
-  "hidden": true,
-  "added": "2026-12-09T12:40:57.083664+00:00"
- },
- {
   "id": "0b5082236c345844",
   "hidden": true,
   "added": "2026-12-09T12:51:01.569519+00:00"
@@ -39459,5 +39449,41 @@
   "id": "1bc0f5528d8b95b3",
   "hidden": true,
   "added": "2026-12-23T12:35:35.905148+00:00"
+ },
+ {
+  "id": "99acb85738b0e4fe",
+  "hidden": true,
+  "added": "2026-12-23T12:44:55.241560+00:00"
+ },
+ {
+  "id": "e40cb18f3208f068",
+  "hidden": true,
+  "added": "2026-12-23T12:44:55.241560+00:00"
+ },
+ {
+  "id": "38a9eeabf07a5ebf",
+  "headline": "Social Commerce Forecast Report 2027 from eMarketer",
+  "why": "eMarketer has published a forecast report on social commerce for 2027. The item gives only the title, so no specific findings are available. Sellers who want the outlook may need to open the report itself.",
+  "category": "Trend",
+  "score": 3,
+  "source": "eMarketer",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wcDd3cUMwaTljRDAxandmN2Z1Mld4RmdudG9UaU1sNVhKUHAxQWVyU1lieFAta1NCSDc1cVJHNjQ1ek9Rb2hXMUdJV00zbFZlZnY3bll6b3ZGVXBOLTZaN0NiWnhEemh1V0pQc2I2cExhLVJUSHgzSmRR?oc=5",
+  "published": "2026-12-23T11:47:35+00:00",
+  "added": "2026-12-23T12:44:55.241560+00:00"
+ },
+ {
+  "id": "967f517792b3145e",
+  "hidden": true,
+  "added": "2026-12-23T12:44:55.241560+00:00"
+ },
+ {
+  "id": "20ac3133ba109847",
+  "hidden": true,
+  "added": "2026-12-23T12:44:55.241560+00:00"
+ },
+ {
+  "id": "179ff844580efc91",
+  "hidden": true,
+  "added": "2026-12-23T12:44:55.241560+00:00"
  }
 ]
