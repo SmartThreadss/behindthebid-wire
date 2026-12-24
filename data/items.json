@@ -1,10 +1,5 @@
 [
  {
-  "id": "25ca16d788caa407",
-  "hidden": true,
-  "added": "2026-12-10T19:52:42.762152+00:00"
- },
- {
   "id": "2a00a369fe7aff7e",
   "headline": "Joybyte Research: 76% of Social-Discovered Purchases Happen Outside Social Apps",
   "why": "New research from Joybyte reports that 76% of purchases that start with social discovery are completed outside social apps. For live sellers, this suggests that in-app sales numbers may understate how much social content drives buying.",
@@ -38583,5 +38578,15 @@
   "id": "2d3044bf7979e286",
   "hidden": true,
   "added": "2026-12-24T19:51:38.189753+00:00"
+ },
+ {
+  "id": "1982ab89d755e637",
+  "hidden": true,
+  "added": "2026-12-24T20:00:57.081573+00:00"
+ },
+ {
+  "id": "263b6cab7ca7664f",
+  "hidden": true,
+  "added": "2026-12-24T20:00:57.081573+00:00"
  }
 ]
