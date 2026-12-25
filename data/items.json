@@ -1,36 +1,5 @@
 [
  {
-  "id": "cd2022cfeaf1e64a",
-  "headline": "Whatnot users report problems, according to a Downdetector alert",
-  "why": "Downdetector alerts show users reporting problems with Whatnot, so live sellers may have trouble streaming or completing sales. The report gives no details on cause or duration.",
-  "category": "Event",
-  "score": 6,
-  "source": "재경일보",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtbEgwQXpJMUxTUXJ2bnpBbUZVZUs5ODBkMFpwWjZLdUJMN1RWMF9YR2txVDduR0daNThXa1hRVXdpeDJ5eElWSXpZNnlNZUVPMWVobm5jUHJfR05yTkFlaWt3?oc=5",
-  "published": "2026-12-11T22:11:00+00:00",
-  "added": "2026-12-11T22:21:16.918933+00:00"
- },
- {
-  "id": "58ac17bbf963c217",
-  "hidden": true,
-  "added": "2026-12-11T22:21:16.918933+00:00"
- },
- {
-  "id": "954768a3fe5ad354",
-  "hidden": true,
-  "added": "2026-12-11T22:21:16.918933+00:00"
- },
- {
-  "id": "c1dd4ead2a29d233",
-  "hidden": true,
-  "added": "2026-12-11T22:21:16.918933+00:00"
- },
- {
-  "id": "5468b593f80556f7",
-  "hidden": true,
-  "added": "2026-12-11T22:21:16.918933+00:00"
- },
- {
   "id": "5fc4e338c1f35a3c",
   "hidden": true,
   "added": "2026-12-11T22:40:26.749200+00:00"
@@ -38361,5 +38330,15 @@
   "id": "d2a7796b287fb061",
   "hidden": true,
   "added": "2026-12-25T22:18:25.021911+00:00"
+ },
+ {
+  "id": "33d0b1786c1cfdde",
+  "hidden": true,
+  "added": "2026-12-25T22:27:44.322574+00:00"
+ },
+ {
+  "id": "8cf7863ea5547fb5",
+  "hidden": true,
+  "added": "2026-12-25T22:27:44.322574+00:00"
  }
 ]
