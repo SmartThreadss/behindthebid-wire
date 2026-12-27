@@ -1,16 +1,5 @@
 [
  {
-  "id": "6738bd3927ff96bf",
-  "headline": "Amazon and eBay ban AI toys from their websites",
-  "why": "Amazon and eBay will no longer allow AI toys to be sold on their websites, according to KIRO 7 News. Sellers who list AI toys on these platforms, including on eBay Live or Amazon Live, should check whether their items are affected. The report gives no details on scope or reasons.",
-  "category": "Platform change",
-  "score": 6,
-  "source": "KIRO 7 News Seattle",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMWV4VHZBZ1UyeTdET1JQV3BFTXBqbGFhakhqZUNHbWxSZHRCSk5sbVpKck81ZEdDOEdVRzYxWjFXM0ZWT1ZBRGRnaGR5VC1wcDI0cFQwaFlZY2dMY29SQXFCZ1FLVWdNbHFVZ1ZpQWpOUk1wSE8ySi01b0xvWmtzZW5YaHJMUERzeEdMM2psbEIxZ3lVMXNxenNpRXRWVFNyMEhWcjVJR3ZELWtGRUE?oc=5",
-  "published": "2026-12-13T03:15:32+00:00",
-  "added": "2026-12-13T03:22:19.872143+00:00"
- },
- {
   "id": "e511a6187e4d9b74",
   "hidden": true,
   "added": "2026-12-13T03:40:54.302776+00:00"
@@ -37766,5 +37755,15 @@
   "id": "b082545131d85cd3",
   "hidden": true,
   "added": "2026-12-27T03:19:51.866356+00:00"
+ },
+ {
+  "id": "c70869762d3b507b",
+  "hidden": true,
+  "added": "2026-12-27T03:29:09.862607+00:00"
+ },
+ {
+  "id": "e44161b54d312195",
+  "hidden": true,
+  "added": "2026-12-27T03:29:09.862607+00:00"
  }
 ]
