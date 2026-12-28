@@ -1,10 +1,5 @@
 [
  {
-  "id": "2e6a1ed25049c19b",
-  "hidden": true,
-  "added": "2026-12-14T14:30:42.183175+00:00"
- },
- {
   "id": "2a2b673c78fe95c6",
   "hidden": true,
   "added": "2026-12-14T14:40:04.046897+00:00"
@@ -36739,5 +36734,26 @@
   "id": "11853c48c9aad92b",
   "hidden": true,
   "added": "2026-12-28T14:21:37.333072+00:00"
+ },
+ {
+  "id": "74a596e7fd79bf60",
+  "hidden": true,
+  "added": "2026-12-28T14:30:58.620775+00:00"
+ },
+ {
+  "id": "8f13471f01617598",
+  "headline": "WCCB Charlotte's 'What The Tech?' names Whatnot its app of the day",
+  "why": "A local TV segment spotlights Whatnot, a live-shopping app. The item gives no details on features, fees or policy changes, so it is general visibility rather than news sellers can act on.",
+  "category": "Trend",
+  "score": 2,
+  "source": "WCCB Charlotte",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTWpyeEJkcVlkUUJockptTkJpbDYzUGEySXVlbHFURU53S0dpRnN3cW1CRzFraWJlMDBUNGVqWHQ1clNLeFY0ZFdrV2VfNFZUcmJCckRzc3MxbVhTdTFCMkVGS2FTQ1kydlJudHRYbEdsWE12dnJESFE3X29wQ1VaSVUzbXA?oc=5",
+  "published": "2026-12-28T14:24:59+00:00",
+  "added": "2026-12-28T14:30:58.620775+00:00"
+ },
+ {
+  "id": "5da7ba1da26b2068",
+  "hidden": true,
+  "added": "2026-12-28T14:30:58.620775+00:00"
  }
 ]
