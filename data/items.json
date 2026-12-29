@@ -1,30 +1,5 @@
 [
  {
-  "id": "148d069301ae9c59",
-  "hidden": true,
-  "added": "2026-12-15T14:50:11.843308+00:00"
- },
- {
-  "id": "aed10ea8bcb868a8",
-  "hidden": true,
-  "added": "2026-12-15T14:50:11.843308+00:00"
- },
- {
-  "id": "3e91975042e4db05",
-  "hidden": true,
-  "added": "2026-12-15T14:50:11.843308+00:00"
- },
- {
-  "id": "1adb91cc55ffc8d7",
-  "hidden": true,
-  "added": "2026-12-15T14:50:11.843308+00:00"
- },
- {
-  "id": "db6d42e309781ce9",
-  "hidden": true,
-  "added": "2026-12-15T14:50:11.843308+00:00"
- },
- {
   "id": "cd92614932af9e5d",
   "hidden": true,
   "added": "2026-12-15T14:59:37.166944+00:00"
@@ -36383,5 +36358,26 @@
   "id": "ef126d05c6526e37",
   "hidden": true,
   "added": "2026-12-29T14:46:18.592280+00:00"
+ },
+ {
+  "id": "98330c99d36a0c3a",
+  "hidden": true,
+  "added": "2026-12-29T14:55:40.963745+00:00"
+ },
+ {
+  "id": "bb7d4da333a285a6",
+  "headline": "Google Merchant Center adds product category reporting for YouTube affiliates",
+  "why": "Google Merchant Center now offers product category reporting for YouTube affiliates, per Affiverse. The source gives no details on how the reporting works, so its impact on sellers is unclear for now.",
+  "category": "Platform change",
+  "score": 4,
+  "source": "Affiverse",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdVo3dmk2UFNMbjRfamlaYlBFdzN4MWlPRlNvb2hwamZ1cF8yeEg0aDh0N19oSUEtM2ROOHBoY1F2Qmtsa2V1S1c4Qk1UYktNaXJGdGdON2hpNndwc0FhY0RqSk9JYTVobnc3eTlPdEdGZmVFakNrU2ZfdVBpNTkwXzdXQU9ueWN4TnBYS2ZaSk5oZw?oc=5",
+  "published": "2026-12-29T11:39:13+00:00",
+  "added": "2026-12-29T14:55:40.963745+00:00"
+ },
+ {
+  "id": "69332df1df0dd912",
+  "hidden": true,
+  "added": "2026-12-29T14:55:40.963745+00:00"
  }
 ]
