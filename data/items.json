@@ -1,20 +1,5 @@
 [
  {
-  "id": "cd92614932af9e5d",
-  "hidden": true,
-  "added": "2026-12-15T14:59:37.166944+00:00"
- },
- {
-  "id": "2f9c74639bd10807",
-  "hidden": true,
-  "added": "2026-12-15T14:59:37.166944+00:00"
- },
- {
-  "id": "691db3febb591949",
-  "hidden": true,
-  "added": "2026-12-15T14:59:37.166944+00:00"
- },
- {
   "id": "ccef292a76082548",
   "hidden": true,
   "added": "2026-12-15T15:09:00.585677+00:00"
@@ -36379,5 +36364,31 @@
   "id": "69332df1df0dd912",
   "hidden": true,
   "added": "2026-12-29T14:55:40.963745+00:00"
+ },
+ {
+  "id": "1bd0cf0da5ca75b3",
+  "hidden": true,
+  "added": "2026-12-29T15:05:00.286584+00:00"
+ },
+ {
+  "id": "c1b7386e6a568197",
+  "headline": "When Content Creators Become the New Retail Shelf",
+  "why": "The piece frames creators as a new retail shelf, which points to social commerce as a sales channel. The text gives no specifics, so treat it as a general trend signal rather than a concrete change.",
+  "category": "Trend",
+  "score": 3,
+  "source": "MarkHub24",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR21vdjFpdGFBaXotWWxucGFPdGY3WjZQc29YckdJMFIwSHk5czFIWUJISXQzdVYwUld5YW9Ec25mSlFGWVNwUkhpRllHMmd1WFdfU2Z1Yl84eGNhZmNJU0xSM0xMSjdkcVF3cGlHREUzdm9Ga1llWGtLb3FsSGF6WFdvb08wa1k?oc=5",
+  "published": "2026-12-29T12:16:00+00:00",
+  "added": "2026-12-29T15:05:00.286584+00:00"
+ },
+ {
+  "id": "70a9196c9b5423f4",
+  "hidden": true,
+  "added": "2026-12-29T15:05:00.286584+00:00"
+ },
+ {
+  "id": "7a35fdce89e2c9cd",
+  "hidden": true,
+  "added": "2026-12-29T15:05:00.286584+00:00"
  }
 ]
