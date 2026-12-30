@@ -1,16 +1,5 @@
 [
  {
-  "id": "d3d1d80a8fff083c",
-  "headline": "YouTube is putting instant-buy product cards next to ads",
-  "why": "YouTube is adding instant-buy product cards alongside ads, which adds another shoppable placement on a major video platform. Sellers who stream or post video may need to watch how this affects product visibility and buyer behavior.",
-  "category": "Platform change",
-  "score": 6,
-  "source": "Tubefilter",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONWFLNzJ2MWpaYXpsM0FFSTYzU2pmVi1PaWluR3AxTjgxX05GMmY2QVhqckU3UEE0US1wTFVWT0JfNE5meWZqeS05TlhHTy0tTFNXazV5Z3lVa01KMWZZWWxpVTlHZTBiNm9SbWg2LW5NZjd4NnpSVHJXUEphcWx3NlhhRnprZ2VRYlh5cGNkYWNtQTJUMkFfMFg0NmJSdw?oc=5",
-  "published": "2026-12-16T02:54:48+00:00",
-  "added": "2026-12-16T03:01:39.860771+00:00"
- },
- {
   "id": "322962bdbac4b0b2",
   "hidden": true,
   "added": "2026-12-16T03:11:35.623598+00:00"
@@ -36680,5 +36669,10 @@
   "id": "fe8c7616a29726d8",
   "hidden": true,
   "added": "2026-12-30T02:54:29.365211+00:00"
+ },
+ {
+  "id": "8749ada4bddddca3",
+  "hidden": true,
+  "added": "2026-12-30T03:03:50.998197+00:00"
  }
 ]
